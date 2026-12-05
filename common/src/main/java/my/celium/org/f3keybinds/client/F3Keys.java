@@ -1,5 +1,6 @@
 package my.celium.org.f3keybinds.client;
 
+import my.celium.org.f3keybinds.compat.Keys;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -139,7 +140,7 @@ public final class F3Keys {
         int modifiers = minecraft.hasShiftDown() ? InputConstants.MOD_SHIFT : 0;
         vanilla.setKey(placeholder);
         try {
-            target.accept(new KeyEvent(placeholder.getValue(), 0, modifiers));
+            target.accept(Keys.press(placeholder.getValue(), 0, modifiers));
         } finally {
             vanilla.setKey(own);
         }
@@ -147,7 +148,7 @@ public final class F3Keys {
 
     private static InputConstants.Key freePlaceholder(Options options) {
         for (int code : PLACEHOLDERS) {
-            InputConstants.Key candidate = InputConstants.getKey(new KeyEvent(code, 0, 0));
+            InputConstants.Key candidate = InputConstants.getKey(Keys.press(code, 0, 0));
             boolean used = false;
             for (KeyMapping mapping : options.keyMappings) {
                 if (candidate.equals(((KeyMappingAccessor) mapping).f3keybinds$key())) {
@@ -159,6 +160,6 @@ public final class F3Keys {
                 return candidate;
             }
         }
-        return InputConstants.getKey(new KeyEvent(PLACEHOLDERS[0], 0, 0));
+        return InputConstants.getKey(Keys.press(PLACEHOLDERS[0], 0, 0));
     }
 }
