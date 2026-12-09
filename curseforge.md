@@ -27,7 +27,7 @@ All the new keys start unbound, so nothing changes until you pick one, and nothi
 - Toggle Lost Focus Pause (F3 + P)
 - Start/Stop Profiling (F3 + L)
 - The FPS, network and profiling charts, the lightmap texture, and the texture and version dumps
-- Toggle Improved Transparency (Minecraft 26.3)
+- Toggle Improved Transparency (Minecraft 26.3 and newer)
 
 ## The game mode switcher
 
@@ -39,6 +39,6 @@ Vanilla picks a game mode when you let go of F3. With one key there is no F3 to 
 
 - Each key runs Minecraft's own F3 code, so you get the same chat messages as vanilla, and servers with "reduced debug info" turned on still block chunk borders and hitboxes, just like F3 + G
 - Client-side only: install it on your own game, it works on any server
-- Fabric, Forge and NeoForge, Minecraft 26.1 to 26.3
+- Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it)
 - Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel). Without it the game still starts, and F3 Keybinds tells you in chat that Mycel is missing
 - In 11 languages: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese and Simplified Chinese

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/f3-keybinds"><img src="https://img.shields.io/curseforge/dt/1819570?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/f3-keybinds/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.3-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.3"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/f3-keybinds/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.4-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.4"></a>
   <img src="https://img.shields.io/badge/loaders-Fabric%2C%20Forge%2C%20NeoForge-1E88E5?style=flat-square" alt="Fabric, Forge, NeoForge">
   <img src="https://img.shields.io/badge/side-client%20only-8E44AD?style=flat-square" alt="Client only">
   <img src="https://img.shields.io/badge/Java-25-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25">
@@ -27,7 +27,7 @@
 
 ![Every F3 shortcut](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/every-f3-shortcut.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/every-f3-shortcut-box.svg" alt="Show Chunk Boundaries (F3 + G) Show Hitboxes (F3 + B) Show Advanced Tooltips (F3 + H) Reload Chunks (F3 + A) Reload Resource Packs (F3 + T) Clear Chat (F3 + D) Copy Location (F3 + C) and Copy Data (F3 + I, hold Shift for the full data) Game Mode Switcher (F3 + F4) Cycle Spectator (F3 + N) Debug Options (F3 + F6) Toggle Lost Focus Pause (F3 + P) Start/Stop Profiling (F3 + L) The FPS, network and pr" width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/main/docs/img/banners/every-f3-shortcut-box.svg" alt="Show Chunk Boundaries (F3 + G) Show Hitboxes (F3 + B) Show Advanced Tooltips (F3 + H) Reload Chunks (F3 + A) Reload Resource Packs (F3 + T) Clear Chat (F3 + D) Copy Location (F3 + C) and Copy Data (F3 + I, hold Shift for the full data) Game Mode Switcher (F3 + F4) Cycle Spectator (F3 + N) Debug Options (F3 + F6) Toggle Lost Focus Pause (F3 + P) Start/Stop Profiling (F3 + L) The FPS, network and pr" width="100%">
 
 ![The game mode switcher](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/the-game-mode-switcher.svg)
 
@@ -37,4 +37,4 @@
 
 ![Good to know](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/good-to-know.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/good-to-know-box.svg" alt="Each key runs Minecraft's own F3 code, so you get the same chat messages as vanilla, and servers with &quot;reduced debug info&quot; turned on still block chunk borders and hitboxes, just like F3 + G Client-side only: install it on your own game, it works on any server Fabric, Forge and NeoForge, Minecraft 26.1 to 26.3 Requires Mycel. Without it the game still starts, and F3 Keybinds tells you in chat that " width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/main/docs/img/banners/good-to-know-box.svg" alt="Each key runs Minecraft's own F3 code, so you get the same chat messages as vanilla, and servers with &quot;reduced debug info&quot; turned on still block chunk borders and hitboxes, just like F3 + G Client-side only: install it on your own game, it works on any server Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it) Requires Mycel. Without it th" width="100%">
