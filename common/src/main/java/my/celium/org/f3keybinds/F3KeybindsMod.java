@@ -17,7 +17,7 @@ import my.celium.org.metadata.ModMetadata;
 public final class F3KeybindsMod {
     public static final String ID = "f3keybinds";
 
-    public static final ModMetadata META = ModMetadata.builder(ID, "F3 Keybinds", "1.1.1")
+    public static final ModMetadata META = ModMetadata.builder(ID, "F3 Keybinds", "1.1.2")
             .author("MyCelium")
             .website("https://www.curseforge.com/minecraft/mc-mods/f3-keybinds")
             .updateUrl("https://wiki.mycelium-gg.org/updates/f3keybinds.json")
