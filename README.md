@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/header.svg" alt="F3 Keybinds" width="100%">
-</p>
+![F3 Keybinds](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/f3-keybinds"><img src="https://img.shields.io/curseforge/dt/1819570?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,28 +11,73 @@
   <a href="https://github.com/MyCelium-GG/F3-Keybinds/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/F3-Keybinds?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/f3keybinds/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/about-the-mod.svg)
+![Chunk borders and hitboxes turned on with one key each, with vanilla's chat messages](docs/img/page/chunk-borders-hitboxes.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/about.svg" alt="F3 Keybinds F3 Keybinds is a client-side Minecraft mod that puts every F3 shortcut on a key of its own. Show chunk borders, show hitboxes, turn on advanced tooltips, reload chunks or open the game mode switcher with one key you choose, without holding F3. It's made for laptops and small keyboards, where F3 only works with the Fn key and Fn + F3 + G often does nothing at all." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![Chunk borders and hitboxes turned on with one key each, with vanilla's chat messages](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/main/docs/img/shots/chunk-borders-hitboxes.png)
+Minecraft hides useful things behind F3 shortcuts, like F3 + G for chunk borders or F3 + B for hitboxes. On many laptops and small keyboards F3 only works together with Fn, and then Fn + F3 + G often does nothing at all. F3 Keybinds puts each of these shortcuts on one key that you choose.
 
-![How it works](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/how-it-works.svg)
+![How to set it up](docs/img/page/h-how-to-set-it-up.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/how-it-works-box.svg" alt="1. Open Options > Controls > Key Binds and scroll to Debug 2. Every F3 shortcut now has a second entry ending in (no F3), for example Show Chunk Boundaries (no F3) 3. Click it and press the key you want. That's it: the key works on its own from now on All the new keys start unbound, so nothing changes until you pick one, and nothing clashes with your other keys. Vanilla's F3 combos keep working as" width="100%">
+1. Open **Options**, then **Controls**, then **Key Binds**, and scroll to **Debug**
+2. Each F3 shortcut now has a second entry that ends in **(no F3)**
+3. Click it and press the key you want
 
-![Every F3 shortcut](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/every-f3-shortcut.svg)
+All new keys start empty, so nothing changes until you set one. The normal F3 combinations keep working.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/main/docs/img/banners/every-f3-shortcut-box.svg" alt="Show Chunk Boundaries (F3 + G) Show Hitboxes (F3 + B) Show Advanced Tooltips (F3 + H) Reload Chunks (F3 + A) Reload Resource Packs (F3 + T) Clear Chat (F3 + D) Copy Location (F3 + C) and Copy Data (F3 + I, hold Shift for the full data) Game Mode Switcher (F3 + F4) Cycle Spectator (F3 + N) Debug Options (F3 + F6) Toggle Lost Focus Pause (F3 + P) Start/Stop Profiling (F3 + L) The FPS, network and pr" width="100%">
+![What you can bind](docs/img/page/h-what-you-can-bind.png)
 
-![The game mode switcher](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/the-game-mode-switcher.svg)
+- Chunk borders, hitboxes and advanced tooltips
+- Reload chunks and resource packs
+- The game mode switcher, and switching to spectator and back
+- Copy your location or the data of what you look at
+- Clear the chat
+- Keep the game running when you switch to another window
+- Profiling, the FPS and network charts, and the other debug tools
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/the-game-mode-switcher-box.svg" alt="Vanilla picks a game mode when you let go of F3. With one key there is no F3 to let go, so: press your key to open the switcher, press it again to move to the next mode, then press Enter, Space or click to pick it. The hint at the bottom shows your key instead of F4." width="100%">
+![The game mode switcher](docs/img/page/h-the-game-mode-switcher.png)
 
-![The game mode switcher opened with the K key, showing "K Next"](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/main/docs/img/shots/game-mode-switcher.png)
+Normally you hold F3 and let go to choose. With one key it works like this: press it to open the switcher, press it again to move on, and confirm with Enter, Space or a click.
 
-![Good to know](https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/42c28ac3100c/docs/img/banners/good-to-know.svg)
+![The game mode switcher opened with the K key, showing K Next](docs/img/page/game-mode-switcher.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/F3-Keybinds/main/docs/img/banners/good-to-know-box.svg" alt="Each key runs Minecraft's own F3 code, so you get the same chat messages as vanilla, and servers with &quot;reduced debug info&quot; turned on still block chunk borders and hitboxes, just like F3 + G Client-side only: install it on your own game, it works on any server Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it) Requires Mycel. Without it th" width="100%">
+![Fair on servers](docs/img/page/h-fair-on-servers.png)
+
+Each key runs Minecraft's own code. If a server blocks chunk borders and hitboxes, they stay blocked here too.
+
+![How to install](docs/img/page/h-how-to-install.png)
+
+Put F3 Keybinds and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. It runs only in your own game, so it works on every server.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+![Settings](docs/img/page/h-settings.png)
+
+The settings are in `config/f3keybinds.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set f3keybinds`.
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Turns all F3 Keybinds keys on or off. Vanilla's F3 combos work either way. |
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/f3keybinds/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/bread-fps"><img src="docs/img/page/b-bread.png" alt="Bread" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-server-list"><img src="docs/img/page/b-better-server-list.png" alt="Better Server List" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/dark-mode"><img src="docs/img/page/b-dark-mode.png" alt="Dark Mode" height="45"></a>
+</p>
