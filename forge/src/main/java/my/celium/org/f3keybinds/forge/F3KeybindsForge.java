@@ -10,7 +10,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.ConfigScreenHandler;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.fml.ModList;
-import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLEnvironment;
@@ -18,7 +17,7 @@ import net.minecraftforge.fml.loading.FMLEnvironment;
 /** Forge entrypoint. Everything else is client side, in {@link ForgeClient}. */
 @Mod(F3KeybindsMod.ID)
 public final class F3KeybindsForge {
-    public F3KeybindsForge(@SuppressWarnings("unused") FMLJavaModLoadingContext context) {
+    public F3KeybindsForge(FMLJavaModLoadingContext context) {
         if (!ModList.isLoaded("mycel")) {
             MissingMycel.logOnce();
             if (FMLEnvironment.dist == Dist.CLIENT) {
@@ -29,7 +28,7 @@ public final class F3KeybindsForge {
         ModGate.open();
         F3KeybindsMod.init();
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
+            context.registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
                     () -> new ConfigScreenHandler.ConfigScreenFactory(
                             (Minecraft minecraft, Screen parent) -> ClientHooks.createConfigScreen(parent, F3KeybindsMod.ID)));
             ForgeClient.register();
